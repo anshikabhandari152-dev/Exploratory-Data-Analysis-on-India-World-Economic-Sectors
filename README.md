@@ -68,14 +68,23 @@ sample:
 # Business Questions Answered
 
 1.Which country contributes the highest total GDP?
+
 2.Which sector has the highest average GDP?
+
 3.Which sector employs the largest workforce?
+
 4.Is there a relationship between employment and GDP?
+
 5.Which year recorded the highest GDP?
+
 6.Which country has the highest economic growth?
+
 7.Which sector has the lowest growth?
+
 8.Are there any outliers in GDP?
+
 9.Which variables are positively correlated?
+
 10.Which variables are negatively correlated?
 
 # Key findings
